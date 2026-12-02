@@ -5,7 +5,7 @@ first_name: Sara
 last_name: Flores
 
 # Shown under the name on the Lab page (e.g., "PhD Student, Health Behavior")
-role: NCI - Cancer Prevention Fellow
+role: Cancer Prevention Fellow - National Cancer Institute
 
 # Short bio shown on the Lab page card (one or two sentences)
 bio: "Sara earned her PhD in Health Education from the Texas A&M School of Public Health and is now a Cancer Prevention Fellow."

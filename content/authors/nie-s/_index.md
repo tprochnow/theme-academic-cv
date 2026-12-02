@@ -5,7 +5,7 @@ first_name: Shuqi
 last_name: Nie
 
 # Shown under the name on the Lab page (e.g., "PhD Student, Health Behavior")
-role: Graduate Student
+role: PhD Student
 
 # Short bio shown on the Lab page card (one or two sentences)
 bio: "Shuqi Nie, M.Arch, is a first-year PhD student and research assistant in the School of Public Health at Texas A&M University."

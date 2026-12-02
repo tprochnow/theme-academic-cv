@@ -8,7 +8,7 @@ last_name: Ratlamwala
 role: Undergraduate Researcher
 
 # Short bio shown on the Lab page card (one or two sentences)
-bio: "Alaqmar Ratlamwala is an undergraduate student at Texas A&M University majoring in Kinesiology with a concentration in Motor Behavior, pursuing a career in medicine with interests in health equity, physical activity, and improving health outcomes in underserved communities."
+bio: "Alaqmar Ratlamwala is an undergraduate student at Texas A&M University majoring in Kinesiology with a concentration in Motor Behavior."
 
 # Research interests shown on the Lab page card (optional)
 interests: [Health Disparities, Physical Activity, Social Determinants of Health]
